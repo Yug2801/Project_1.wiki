@@ -37,5 +37,5 @@ https://www.tinkercad.com/things/ltUnzvQjCFJ-fantastic-jaban/editel?sharecode=Qc
 ![3b1 project1](https://user-images.githubusercontent.com/95994453/172873545-73196441-75f2-4958-9325-73be07bd6399.png)
 
 C. Design a custom PCB containing an Arduino Nano, IR receiver(for receiving signals from remote), Buck converter (for powering servo and Nano), a connector for servo and a connector for 12V power supply.
-![3c project1](https://user-images.githubusercontent.com/95994453/172873773-407ccd68-08c9-4ab1-a1ec-ad7c73de3bbc.png)
-
+![3c1 project1](https://user-images.githubusercontent.com/95994453/172891097-64c0c4e3-68eb-4b10-ae1b-d7a8fc8ba511.png)
+![3c2 project1](https://user-images.githubusercontent.com/95994453/172891113-1fdf0dcc-3e6a-4c72-a29d-61166999bfa1.png)
