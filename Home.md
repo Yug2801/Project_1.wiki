@@ -8,7 +8,7 @@ VAISHNAVI 2021UEE1309
 
 Q1. A push-button switch and an LED is connected to Arduino UNO. When we press the switch, the LED will glow. Simulate this circuit on tinkercad
 
-https://www.tinkercad.com/things/3vTkT9Vm3zI-incredible-albar/editel?sharecode=JCoCLC5TlTi11klqyd6Mvhc8t7sWIzwV8tr61q60iaM> * 1. > 
+https://www.tinkercad.com/things/3vTkT9Vm3zI-incredible-albar/editel?sharecode=Z-xL2mMR32LkRgsEHgdLsAOzXJJ4uCXhYYAXdcAUzj0> * 1. > 
 ***
 
 ![1 PROJECT](https://user-images.githubusercontent.com/95994453/172871306-0e6a2dde-eabf-4a44-a23b-7973b455d852.png)
